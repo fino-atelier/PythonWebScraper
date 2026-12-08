@@ -1,0 +1,102 @@
+https://naenara.com.kp/ : ERROR / SSLError
+https://kcna.kp/ : ERROR / SSLError
+https://rodong.rep.kp/ : ERROR / SSLError
+https://vok.rep.kp/ : ERROR / SSLError
+https://pyongyangtimes.com.kp/ : ERROR / SSLError
+https://friend.com.kp/ : ERROR / ConnectionError
+https://airkoryo.com.kp/ : ERROR / SSLError
+https://mfa.gov.kp/ : ERROR / SSLError
+https://ryongnamsan.edu.kp/ : ERROR / SSLError
+https://kass.org.kp/ : ERROR / SSLError
+https://www.nknews.org/ : 520 <none>
+https://www.dailynk.com/english/ : 200 OK
+https://www.38north.org/ : 403 Forbidden
+https://www.nkleadershipwatch.org/ : 403 Forbidden
+https://www.northkoreatech.org/ : 403 Forbidden
+https://www.ncnk.org/ : 200 OK
+https://www.hrnk.org/ : 200 OK
+https://www.rfa.org/english/news/korea/ : 200 OK
+https://www.voakorea.com/ : 200 OK
+https://apnews.com/hub/north-korea : 403 Forbidden
+https://www.reuters.com/world/asia-pacific/north-korea/ : 401 HTTP Forbidden
+https://www.bbc.com/news/topics/c9wpm0en4j7t : 404 Not Found
+https://www.theguardian.com/world/north-korea : 200 OK
+https://www.cnn.com/specials/asia/north-korea : 200 OK
+https://www.nytimes.com/topic/destination/north-korea : 403 Forbidden
+https://www.washingtonpost.com/world/north-korea/ : ERROR / ReadTimeout
+https://www.aljazeera.com/where/north-korea/ : 200 OK
+https://www.dw.com/en/north-korea/t-17489220 : 404 Not Found
+https://www.france24.com/en/tag/north-korea/ : 403 Forbidden
+https://www3.nhk.or.jp/nhkworld/en/news/tags/34/ : 404 Not Found
+https://www.scmp.com/topics/north-korea : 200 OK
+https://www.koreaherald.com/section/020100000000 : 403 Forbidden
+https://english.hani.co.kr/arti/english_edition/e_northkorea/ : 403 Forbidden
+https://www.koreatimes.co.kr/www2/nation/northkorea.asp : 200 OK
+https://www.japantimes.co.jp/tag/north-korea/ : 403 Forbidden
+https://en.yna.co.kr/north-korea : 400 Bad Request
+https://world.kbs.co.kr/service/news_list.htm?lang=e&Seq_Code=1 : 200 OK
+https://www.arirang.com/news : 200 
+https://www.channelnewsasia.com/asia/north-korea : 404 Not Found
+https://www.abc.net.au/news/topic/north-korea : 404 Not Found
+https://www.nbcnews.com/north-korea : 404 Not Found
+https://www.cbsnews.com/north-korea/ : 404 Not Found
+https://www.npr.org/sections/north-korea/ : 404 Not Found
+https://www.pbs.org/newshour/tag/north-korea : 200 OK
+https://www.telegraph.co.uk/north-korea/ : 403 Forbidden
+https://news.sky.com/topic/north-korea-5725 : 403 Forbidden
+https://www.euronews.com/tag/north-korea : 406 Not Acceptable
+https://www.axios.com/world/north-korea : 403 Forbidden
+https://www.ft.com/north-korea : 403 Forbidden
+https://www.economist.com/asia/north-korea : 403 Forbidden
+https://www.csis.org/programs/korea-chair : 200 OK
+https://www.brookings.edu/topic/north-korea/ : 200 OK
+https://www.cfr.org/asia/north-korea : 200 OK
+https://www.rand.org/topics/north-korea.html : 403 Forbidden
+https://www.nti.org/countries/north-korea/ : 403 Forbidden
+https://www.iiss.org/online-analysis/online-analysis/?q=north+korea : 403 Forbidden
+https://www.crisisgroup.org/asia/north-east-asia/korean-peninsula : 403 Forbidden
+https://www.un.org/securitycouncil/sanctions/1718 : 403 Forbidden
+https://www.iaea.org/newscenter/focus/dprk : 403 Forbidden
+https://www.unicef.org/dprk/ : 200 OK
+https://www.wfp.org/countries/democratic-peoples-republic-korea : 403 Forbidden
+https://www.who.int/countries/prk/ : 200 OK
+https://www.fao.org/countryprofiles/index/en/?iso3=PRK : 404 Not Found
+https://www.ohchr.org/en/countries/democratic-peoples-republic-korea : 403 Forbidden
+https://www.hrw.org/asia/north-korea : 403 Forbidden
+https://www.amnesty.org/en/location/asia-and-the-pacific/east-asia/north-korea/ : 200 OK
+https://www.state.gov/countries-areas/north-korea/ : 403 Forbidden
+https://www.gov.uk/world/north-korea : 200 OK
+https://www.mofa.go.jp/region/asia-paci/n_korea/ : 403 Forbidden
+https://www.unhcr.org/countries/democratic-peoples-republic-korea : 403 Forbidden
+https://www.unocha.org/democratic-peoples-republic-korea : 403 Forbidden
+https://www.imf.org/en/Countries/PRK : 404 Not Found
+https://keia.org/ : 200 OK
+https://www.kiep.go.kr/eng/ : 400 Bad Request
+https://www.kdi.re.kr/eng/ : 200 OK
+https://www.piie.com/topic/north-korea : 403 Forbidden
+https://www.wilsoncenter.org/program/north-korea-international-documentation-project : 200 OK
+https://www.stimson.org/program/38-north/ : 403 Forbidden
+https://carnegieendowment.org/regions/korea : 200 OK
+https://www.chathamhouse.org/regions/asia-pacific/korean-peninsula : 403 Forbidden
+https://www.sipri.org/research/armament-and-disarmament : 200 OK
+https://opennuclear.org/ : 200 OK
+https://nautilus.org/ : 200 OK
+https://eastasiaforum.org/ : 200 OK
+https://thediplomat.com/tag/north-korea/ : 200 OK
+https://koreajoongangdaily.joins.com/section/north-korea : 404 Not Found
+https://www.nkeconwatch.com/ : 403 Forbidden
+https://www.nknews.org/category/news/ : 520 <none>
+https://www.voakorea.com/z/599 : 404 Not Found
+https://www.rfa.org/korean/in_focus/nk_nuclear/ : 404 Not Found
+https://news.un.org/en/tags/democratic-peoples-republic-korea : 404 Not Found
+https://press.un.org/en/security-council : 200 OK
+https://crsreports.congress.gov/ : 403 Forbidden
+https://fas.org/initiative/north-korea/ : 404 Not Found
+https://aparc.fsi.stanford.edu/korea : 200 OK
+https://beyondparallel.csis.org/ : 403 Forbidden
+https://globalinitiative.net/analysis/north-korea/ : 404 Not Found
+https://www.nknews.org/category/analysis/ : 520 <none>
+https://www.38north.org/category/analysis/ : 403 Forbidden
+https://www.38north.org/category/satellite-imagery/ : 403 Forbidden
+https://www.ncnk.org/resources/ : 403 Forbidden
+https://www.hrnk.org/publications/ : 200 OK
