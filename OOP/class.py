@@ -8,11 +8,18 @@ class Puppy:
     
     # Accessing data / Customizing / 출력 담당
     def __str__(self):
-        return f"{self.breed} puppy named {self.name}"
+        return f"Name: {self.name} Age: {self.age} Breed: {self.breed}"
+
+    def introduce(self):
+        return f"Woof Woof! \nMy name is {self.name} and I am a baby {self.breed}.\nWoof Woof!"
+
 
 # Puppy class의 instance(object) 생성
 ruffus = Puppy(name="Ruffus", breed="Beagle")
 bibi = Puppy(name="Bibi", breed="Dalmatian")
 
-print(ruffus)
-print(bibi)
+print(ruffus.introduce())
+print(bibi.introduce())
+
+# 접근 vs 호출
+# 상속(Inheritence)
