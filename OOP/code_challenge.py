@@ -28,10 +28,11 @@ class Team:
                 return
 
     # Code Challenge 2: total_xp
-    def calculate_total_xp(self):
+    def show_total_xp(self):
         total = 0
         for player in self.players:
             total += player.xp
+        print(total)
         # 단순히 xp와 인원 수를 곱해서 산출할 수도 있으나, xp가 변동되는 상황을 고려해 
         # 이 로직을 채택했습니다.
 
@@ -47,8 +48,13 @@ team_blue.add_player("test")
 team_x.show_players()
 team_blue.show_players()
 
+# Code Challenge 1
 team_x.remove_player("test")
 team_blue.remove_player("test")
 
 team_x.show_players()
 team_blue.show_players()
+
+# Code Challenge 2
+team_x.show_total_xp()
+team_blue.show_total_xp()
