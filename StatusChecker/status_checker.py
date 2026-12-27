@@ -1,9 +1,14 @@
 from requests import get
 from requests.exceptions import RequestException
 from tqdm import tqdm
+from pathlib import Path
 
 # websites.txt 파일 받아서 리스트로 변환(공백 줄은 삭제)
-with open("websites.txt", "r", encoding="utf-8") as websites_file:
+current_dir = Path(__file__).resolve().parent
+websites_txt = current_dir.parent / "PRIVATE" / "StatusChecker" / "websites.txt"
+results_txt= current_dir.parent / "PRIVATE" / "StatusChecker" / "results.txt"
+
+with open(websites_txt, "r", encoding="utf-8") as websites_file:
     websites = websites_file.read().splitlines()
     
     # websites 리스트의 공백 줄 검사
@@ -22,7 +27,7 @@ for website in tqdm(websites, desc="Processing... ", postfix=" | Wait...", unit=
         results[website] = f"{website} : ERROR / {error.__class__.__name__}"
 
 # 결과 딕셔너리를 파일로 옮기는 과정
-with open("results.txt", "w", encoding="utf-8") as results_file:
+with open(results_txt, "w", encoding="utf-8") as results_file:
     for result in results.values():
         results_file.write(f"{result}\n")
 
