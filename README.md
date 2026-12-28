@@ -2,9 +2,9 @@
 Nomadcoders 학습용 repository
 
 ## Note
-이 리포지토리의 소유자인 본인(@fino-atelier) 이외의 모든 사용자는 Security Ruleset의 적용을 받습니다.
-협업 방법은 다음과 같습니다.
-All the users except for me, the code owner(@fino-atelier), are strictly subjective to the Security Ruleset.
+이 리포지토리의 소유자인 본인(@fino-atelier) 이외의 모든 사용자는 Security Ruleset의 적용을 받습니다.<br>
+협업 방법은 다음과 같습니다.<br>
+All the users except for me, the code owner(@fino-atelier), are strictly subjective to the Security Ruleset.<br>
 You can collaborate with me as follows:
 
  - 권한이 있는 협업자분들: 저장소에서 새 작업 브랜치를 만들어 작업하세요.
