@@ -10,5 +10,4 @@ soup = BeautifulSoup(
     "html.parser"
 )
 
-search_results = soup.find("div", id="search-results")
-print(search_results)
+print(soup)
