@@ -66,7 +66,7 @@
     {
       "actor_id": 82462025,
       "actor_type": "User",
-      "bypass_mode": "pull_request"
+      "bypass_mode": "always"
     }
   ]
 }
