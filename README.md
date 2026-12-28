@@ -1,6 +1,7 @@
 # PythonWebScraper
 Nomadcoders 학습용 repository
 
+## Note
 이 리포지토리의 소유자인 본인(@fino-atelier) 이외의 모든 사용자는 Security Ruleset의 적용을 받습니다.
 협업 방법은 다음과 같습니다.
 All the users except for me, the code owner(@fino-atelier), are strictly subjective to the Security Ruleset.
