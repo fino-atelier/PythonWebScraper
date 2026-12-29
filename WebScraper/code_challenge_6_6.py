@@ -22,6 +22,7 @@ class GetResponse:
 # 각 keyword별로 soup을 만들어 웹 크롤링 작업을 진행합니다. (Title/Company/Position/Region/Url)
 class Soup:
     def __init__(self, keyword):
+        self.results = []
         self.content = GetResponse(keyword).return_content()
         self.soup = BeautifulSoup(
             self.content,
@@ -29,24 +30,26 @@ class Soup:
         )
         self.jobs = self.soup.find_all("tr", class_="job")
         for job in self.jobs:
-            self.positions = job.find("td", class_="tags").find_all("h3")
+            self.positions = [h3.get_text(strip=True) for h3 in job.find("td", class_="tags").find_all("h3")]
             job = job.find("td", class_="company_and_position")
             self.title = job.find("a", class_="preventLink")
             self.url = f"https://remoteok.com{self.title["href"]}"
-            self.title = self.title.find("h2", itemprop="title").text
-            self.company = job.find("span", class_="companyLink").text
+            self.title = self.title.find("h2", itemprop="title").get_text(strip=True)
+            self.company = job.find("span", class_="companyLink").get_text(strip=True)
             self.region = job.find("div", class_="location").text
 
-    def return_result(self):
-        result = [
-            self.title,
-            self.company,
-            self.positions,
-            self.region,
-            self.url
-        ]
-        return result
+            self.result = {
+                "title": self.title,
+                "company": self.company,
+                "positions": self.positions,
+                "region": self.region,
+                "url": self.url
+            }
+            self.results.append(self.result)
+
+    def return_results(self):
+        return self.results
 
 # 시작 지점
 for keyword in keywords:
-    print(Soup(keyword).return_result())
+    print(Soup(keyword).return_results())
