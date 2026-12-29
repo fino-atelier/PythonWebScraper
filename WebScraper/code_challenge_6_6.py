@@ -45,7 +45,7 @@ class Soup:
             self.region,
             self.url
         ]
-        return self.result
+        return result
 
 # 시작 지점
 for keyword in keywords:
