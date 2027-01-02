@@ -1,0 +1,18 @@
+{
+  "name": "PythonWebScraper",
+  // 로컬과 같은 Dockerfile / docker-compose.yaml을 그대로 사용
+  "dockerComposeFile": "../docker-compose.yaml",
+  "service": "app",
+  "workspaceFolder": "/code",
+  "forwardPorts": [4000],
+  // /code의 소유자가 컨테이너 사용자(root)와 달라도 git을 쓸 수 있게 하고, Playwright용 Chromium을 설치
+  "postCreateCommand": "git config --global --add safe.directory /code && playwright install --with-deps chromium",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python"],
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/local/bin/python"
+      }
+    }
+  }
+}
